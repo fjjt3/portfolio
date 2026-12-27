@@ -33,3 +33,5 @@ Spec-driven personal portfolio site. Specs live alongside the Astro app at the r
 
 ## Gotchas
 - Feature 001 (Base Structure and Hero) is currently in progress.
+- If `npm install` reports an up-to-date dependency tree but a build fails because a package file or native binding is missing, remove only the failing package directory and reinstall it. Use `npm install --include=optional` when the failure involves an optional native package.
+- With npm 12, `npm run dev -- --host ...` can reject the host argument. Invoke the local Astro executable directly to pass host or port arguments to Astro.

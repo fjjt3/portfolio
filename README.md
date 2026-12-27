@@ -29,6 +29,16 @@ Open [http://localhost:4321](http://localhost:4321).
 | `npm run build` | Build for production → `./dist/` |
 | `npm run preview` | Preview production build locally |
 
+## Troubleshooting dependency files
+
+If `npm install` says everything is up to date but a build fails because a package file is missing or a native binding is invalid:
+
+1. Remove only the failing package directory from `node_modules`.
+2. Reinstall dependencies:
+   - For missing package files such as `shiki/dist/index.mjs`: `npm install`.
+   - For a missing or invalid optional native package such as `@rolldown/binding-win32-x64-msvc`: `npm install --include=optional`.
+3. Run `npm run build` again.
+
 ## Deployment
 
 The Astro adapter is selected for the deployment platform automatically:
