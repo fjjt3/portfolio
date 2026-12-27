@@ -19,7 +19,8 @@ _September 2025 – Present_
 _The Workshop betting software._
 - Built scalable microservices using REST (OpenAPI), gRPC, and WebSockets.
 
-- Main technologies: Claude Code, Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger, JUnit.
+#### Main technologies
+Claude Code, Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger, JUnit.
 
 
 
@@ -38,7 +39,8 @@ _BMW time tracking application_
 - Built RESTful APIs and integrated third-party services.
 - Cloud development.
 
-- Main technologies: Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger, JUnit.
+#### Main technologies
+Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger, JUnit.
 
 
 
@@ -56,7 +58,8 @@ _Custom GPT chatbot._
 - Wrote unit and integration tests.
 - Built RESTful APIs and integrated third-party services.
 
-- Main technologies: Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Docker, Azure, Cypress.
+#### Main technologies
+Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Docker, Azure, Cypress.
 
 
 ## Education

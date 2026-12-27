@@ -69,7 +69,9 @@ _September 2025 – Present_
 
 _The Workshop betting software._
 - Built scalable microservices using REST (OpenAPI), gRPC, and WebSockets.
-- Main technologies: Claude Code, Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger, JUnit.
+
+#### Main technologies
+Claude Code, Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger, JUnit.
 
 ### Backend Developer — Sulzer
 _January 2024 – August 2025_
@@ -85,7 +87,9 @@ _BMW time tracking application._
 - Wrote unit tests.
 - Built RESTful APIs and integrated third-party services.
 - Worked on cloud development.
-- Main technologies: Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger, JUnit.
+
+#### Main technologies
+Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger, JUnit.
 
 ### Backend Developer — PwC
 _January 2022 – January 2024_
@@ -100,7 +104,9 @@ _Custom GPT chatbot._
 - Developed backend services.
 - Wrote unit and integration tests.
 - Built RESTful APIs and integrated third-party services.
-- Main technologies: Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Docker, Azure, Cypress.`,
+
+#### Main technologies
+Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Docker, Azure, Cypress.`,
         },
         {
           title: 'Education',
@@ -170,7 +176,9 @@ _Septiembre de 2025 – Actualidad_
 
 _Software de apuestas de The Workshop._
 - Desarrollo de microservicios escalables con REST (OpenAPI), gRPC y WebSockets.
-- Tecnologías principales: Claude Code, Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger y JUnit.
+
+#### Tecnologías principales
+Claude Code, Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger y JUnit.
 
 ### Desarrollador backend — Sulzer
 _Enero de 2024 – Agosto de 2025_
@@ -186,7 +194,9 @@ _Aplicación de control horario de BMW._
 - Creación de pruebas unitarias.
 - Desarrollo de API REST e integración de servicios de terceros.
 - Desarrollo en la nube.
-- Tecnologías principales: Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger y JUnit.
+
+#### Tecnologías principales
+Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger y JUnit.
 
 ### Desarrollador backend — PwC
 _Enero de 2022 – Enero de 2024_
@@ -201,7 +211,9 @@ _Chatbot GPT personalizado._
 - Desarrollo de servicios backend.
 - Creación de pruebas unitarias y de integración.
 - Desarrollo de API REST e integración de servicios de terceros.
-- Tecnologías principales: Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Docker, Azure y Cypress.`,
+
+#### Tecnologías principales
+Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Docker, Azure y Cypress.`,
         },
         {
           title: 'Formación',
@@ -271,7 +283,9 @@ _September 2025 – heute_
 
 _Wettsoftware von The Workshop._
 - Entwicklung skalierbarer Microservices mit REST (OpenAPI), gRPC und WebSockets.
-- Haupttechnologien: Claude Code, Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger und JUnit.
+
+#### Haupttechnologien
+Claude Code, Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger und JUnit.
 
 ### Backend-Entwickler — Sulzer
 _Januar 2024 – August 2025_
@@ -287,7 +301,9 @@ _BMW-Zeiterfassungsanwendung._
 - Erstellung von Unit-Tests.
 - Entwicklung von RESTful APIs und Integration von Drittanbieterdiensten.
 - Entwicklung von Cloud-Lösungen.
-- Haupttechnologien: Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger und JUnit.
+
+#### Haupttechnologien
+Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger und JUnit.
 
 ### Backend-Entwickler — PwC
 _Januar 2022 – Januar 2024_
@@ -302,7 +318,9 @@ _Individueller GPT-Chatbot._
 - Entwicklung von Backend-Diensten.
 - Erstellung von Unit- und Integrationstests.
 - Entwicklung von RESTful APIs und Integration von Drittanbieterdiensten.
-- Haupttechnologien: Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Docker, Azure und Cypress.`,
+
+#### Haupttechnologien
+Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Docker, Azure und Cypress.`,
         },
         {
           title: 'Ausbildung',
@@ -372,7 +390,9 @@ _Septembre 2025 – aujourd’hui_
 
 _Logiciel de paris de The Workshop._
 - Développement de microservices évolutifs avec REST (OpenAPI), gRPC et WebSockets.
-- Principales technologies : Claude Code, Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger et JUnit.
+
+#### Principales technologies
+Claude Code, Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger et JUnit.
 
 ### Développeur backend — Sulzer
 _Janvier 2024 – août 2025_
@@ -388,7 +408,9 @@ _Application de suivi du temps BMW._
 - Rédaction de tests unitaires.
 - Création d’API RESTful et intégration de services tiers.
 - Développement cloud.
-- Principales technologies : Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger et JUnit.
+
+#### Principales technologies
+Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger et JUnit.
 
 ### Développeur backend — PwC
 _Janvier 2022 – janvier 2024_
@@ -403,7 +425,9 @@ _Chatbot GPT personnalisé._
 - Développement de services backend.
 - Rédaction de tests unitaires et d’intégration.
 - Création d’API RESTful et intégration de services tiers.
-- Principales technologies : Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Docker, Azure et Cypress.`,
+
+#### Principales technologies
+Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Docker, Azure et Cypress.`,
         },
         {
           title: 'Formation',
@@ -473,7 +497,9 @@ _Сентябрь 2025 — настоящее время_
 
 _Платформа для ставок The Workshop._
 - Разработка масштабируемых микросервисов с использованием REST (OpenAPI), gRPC и WebSockets.
-- Основные технологии: Claude Code, Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger и JUnit.
+
+#### Основные технологии
+Claude Code, Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger и JUnit.
 
 ### Backend-разработчик — Sulzer
 _Январь 2024 — август 2025_
@@ -489,7 +515,9 @@ _Система учёта рабочего времени BMW._
 - Написание модульных тестов.
 - Разработка RESTful API и интеграция сторонних сервисов.
 - Разработка облачных решений.
-- Основные технологии: Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger и JUnit.
+
+#### Основные технологии
+Java, Spring Boot, Quarkus, GitHub, Docker, Azure, OpenAPI Swagger и JUnit.
 
 ### Backend-разработчик — PwC
 _Январь 2022 — январь 2024_
@@ -504,7 +532,9 @@ _Персональный GPT-чат-бот._
 - Разработка backend-сервисов.
 - Написание модульных и интеграционных тестов.
 - Разработка RESTful API и интеграция сторонних сервисов.
-- Основные технологии: Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Docker, Azure и Cypress.`,
+
+#### Основные технологии
+Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Docker, Azure и Cypress.`,
         },
         {
           title: 'Образование',
