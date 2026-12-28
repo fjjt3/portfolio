@@ -65,7 +65,11 @@ Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Dock
 ## Education
 
 ### Higher National Diploma in Multiplatform Application Development — Medac
-_March 2022 – August 2022_
+_October 2020 – June 2022_
+
+### Escuela de Organización Industrial — EOI
+_Python Course for Artificial Intelligence_
+_March 2021 – May 2021_
 
 
 

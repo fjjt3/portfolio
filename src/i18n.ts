@@ -84,7 +84,7 @@ _BMW software engineering for car factory production lines._
 
 _BMW time tracking application._
 - Developed REST services and microservices.
-- Wrote unit tests.
+- Unit tests.
 - Built RESTful APIs and integrated third-party services.
 - Worked on cloud development.
 
@@ -96,13 +96,13 @@ _January 2022 – January 2024_
 
 _Business Intelligence Platform._
 - Developed REST services and microservices.
-- Wrote unit and integration tests.
+- Unit and integration tests.
 - Built RESTful APIs and integrated third-party services.
 - Applied agile methodologies (Scrum, Kanban) for project management.
 
 _Custom GPT chatbot._
 - Developed backend services.
-- Wrote unit and integration tests.
+- Unit and integration tests.
 - Built RESTful APIs and integrated third-party services.
 
 #### Main technologies
@@ -111,7 +111,11 @@ Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Dock
         {
           title: 'Education',
           body: `### Higher National Diploma in Multiplatform Application Development — Medac
-_March 2022 – August 2022_`,
+_October 2020 – June 2022_
+
+### Escuela de Organización Industrial — EOI
+_Python Course for Artificial Intelligence_
+_March 2021 – May 2021_`,
         },
         {
           title: 'Skills',
@@ -191,7 +195,7 @@ _Ingeniería de software para las líneas de producción de BMW._
 
 _Aplicación de control horario de BMW._
 - Desarrollo de servicios REST y microservicios.
-- Creación de pruebas unitarias.
+- Pruebas unitarias.
 - Desarrollo de API REST e integración de servicios de terceros.
 - Desarrollo en la nube.
 
@@ -203,13 +207,13 @@ _Enero de 2022 – Enero de 2024_
 
 _Plataforma de inteligencia de negocio._
 - Desarrollo de servicios REST y microservicios.
-- Creación de pruebas unitarias y de integración.
+- Pruebas unitarias y de integración.
 - Desarrollo de API REST e integración de servicios de terceros.
 - Aplicación de metodologías ágiles (Scrum y Kanban) para la gestión de proyectos.
 
 _Chatbot GPT personalizado._
 - Desarrollo de servicios backend.
-- Creación de pruebas unitarias y de integración.
+- Pruebas unitarias y de integración.
 - Desarrollo de API REST e integración de servicios de terceros.
 
 #### Tecnologías principales
@@ -218,7 +222,11 @@ Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Dock
         {
           title: 'Formación',
           body: `### Técnico Superior en Desarrollo de Aplicaciones Multiplataforma — Medac
-_Marzo de 2022 – Agosto de 2022_`,
+_Octubre de 2020 – Junio de 2022_
+
+### Escuela de Organización Industrial — EOI
+_Curso de Python para Inteligencia Artificial_
+_Marzo de 2021 – Mayo de 2021_`,
         },
         {
           title: 'Habilidades',
@@ -298,7 +306,7 @@ _BMW-Softwareentwicklung für Produktionslinien in Automobilwerken._
 
 _BMW-Zeiterfassungsanwendung._
 - Entwicklung von REST-Diensten und Microservices.
-- Erstellung von Unit-Tests.
+- Unit-Tests.
 - Entwicklung von RESTful APIs und Integration von Drittanbieterdiensten.
 - Entwicklung von Cloud-Lösungen.
 
@@ -310,13 +318,13 @@ _Januar 2022 – Januar 2024_
 
 _Business-Intelligence-Plattform._
 - Entwicklung von REST-Diensten und Microservices.
-- Erstellung von Unit- und Integrationstests.
+- Unit- und Integrationstests.
 - Entwicklung von RESTful APIs und Integration von Drittanbieterdiensten.
 - Einsatz agiler Methoden (Scrum, Kanban) im Projektmanagement.
 
 _Individueller GPT-Chatbot._
 - Entwicklung von Backend-Diensten.
-- Erstellung von Unit- und Integrationstests.
+- Unit- und Integrationstests.
 - Entwicklung von RESTful APIs und Integration von Drittanbieterdiensten.
 
 #### Haupttechnologien
@@ -325,7 +333,11 @@ Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Dock
         {
           title: 'Ausbildung',
           body: `### Höherer Abschluss in der Entwicklung von Multiplattform-Anwendungen — Medac
-_März 2022 – August 2022_`,
+_Oktober 2020 – Juni 2022_
+
+### Escuela de Organización Industrial — EOI
+_Python-Kurs für künstliche Intelligenz_
+_März 2021 – Mai 2021_`,
         },
         {
           title: 'Kenntnisse',
@@ -405,7 +417,7 @@ _Développement logiciel BMW pour les lignes de production automobile._
 
 _Application de suivi du temps BMW._
 - Développement de services REST et de microservices.
-- Rédaction de tests unitaires.
+- Tests unitaires.
 - Création d’API RESTful et intégration de services tiers.
 - Développement cloud.
 
@@ -417,13 +429,13 @@ _Janvier 2022 – janvier 2024_
 
 _Plateforme de Business Intelligence._
 - Développement de services REST et de microservices.
-- Rédaction de tests unitaires et d’intégration.
+- Tests unitaires et d’intégration.
 - Création d’API RESTful et intégration de services tiers.
 - Mise en œuvre de méthodes agiles (Scrum, Kanban) pour la gestion de projet.
 
 _Chatbot GPT personnalisé._
 - Développement de services backend.
-- Rédaction de tests unitaires et d’intégration.
+- Tests unitaires et d’intégration.
 - Création d’API RESTful et intégration de services tiers.
 
 #### Principales technologies
@@ -432,7 +444,11 @@ Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Dock
         {
           title: 'Formation',
           body: `### Diplôme supérieur en développement d’applications multiplateformes — Medac
-_Mars 2022 – août 2022_`,
+_Octobre 2020 – juin 2022_
+
+### Escuela de Organización Industrial — EOI
+_Cours Python pour l’intelligence artificielle_
+_Mars 2021 – mai 2021_`,
         },
         {
           title: 'Compétences',
@@ -512,7 +528,7 @@ _Разработка ПО BMW для автомобильных произво�
 
 _Система учёта рабочего времени BMW._
 - Разработка REST-сервисов и микросервисов.
-- Написание модульных тестов.
+- Модульные тесты.
 - Разработка RESTful API и интеграция сторонних сервисов.
 - Разработка облачных решений.
 
@@ -524,13 +540,13 @@ _Январь 2022 — январь 2024_
 
 _Платформа бизнес-аналитики._
 - Разработка REST-сервисов и микросервисов.
-- Написание модульных и интеграционных тестов.
+- Модульные и интеграционные тесты.
 - Разработка RESTful API и интеграция сторонних сервисов.
 - Применение гибких методологий (Scrum, Kanban) для управления проектами.
 
 _Персональный GPT-чат-бот._
 - Разработка backend-сервисов.
-- Написание модульных и интеграционных тестов.
+- Модульные и интеграционные тесты.
 - Разработка RESTful API и интеграция сторонних сервисов.
 
 #### Основные технологии
@@ -539,7 +555,11 @@ Java, Spring Boot, Python, FastAPI, Flask, Pytest, OpenAPI Swagger, GitHub, Dock
         {
           title: 'Образование',
           body: `### Высшее профессиональное образование в области разработки многоплатформенных приложений — Medac
-_Март 2022 — август 2022_`,
+_Октябрь 2020 — июнь 2022_
+
+### Escuela de Organización Industrial — EOI
+_Курс Python для искусственного интеллекта_
+_Март 2021 — май 2021_`,
         },
         {
           title: 'Навыки',
