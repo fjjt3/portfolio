@@ -4,7 +4,7 @@
 An interactive, fast, and visually appealing web portfolio that compiles and highlights my most interesting GitHub projects, serving as a business card for recruiters and the dev community.
 
 1. **Landing Page / Hero** — Impactful presentation and personal value proposition.
-2. **Projects Section** — Dynamic cards connecting with the GitHub API or displaying featured projects.
+2. **Projects Section** — Curated cards displaying featured projects.
 3. **About Me & Contact Section** — Space for bio, technologies I master, and a direct contact form/links.
 
 ## For whom

@@ -35,7 +35,7 @@ _BMW software engineering for car factory production lines._
 
 _BMW time tracking application_
 - Developed REST services and microservices.
-- Wrote unit tests.
+- Unit tests.
 - Built RESTful APIs and integrated third-party services.
 - Cloud development.
 
@@ -49,13 +49,13 @@ _January 2022 – January 2024_
 
 _Business Intelligence Platform._
 - Developed REST services and microservices.
-- Wrote unit and integration tests.
+- Unit and integration tests.
 - Built RESTful APIs and integrated third-party services.
 - Applied agile methodologies (Scrum, Kanban) for project management.
 
 _Custom GPT chatbot._
 - Developed backend services.
-- Wrote unit and integration tests.
+- Unit and integration tests.
 - Built RESTful APIs and integrated third-party services.
 
 #### Main technologies

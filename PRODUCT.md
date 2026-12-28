@@ -32,9 +32,9 @@ Backend-engineer depth. The site leads with real production backend work — Jav
 - Framework: Astro + TypeScript (strict) + Tailwind CSS. No heavy UI component libraries that hurt Lighthouse.
 - Deployed as an SSR Node build (`@astrojs/node`, standalone) to Render (`render.yaml`).
 - Mobile-first and performance-first are mandatory.
-- Content is source-controlled markdown/JSON; adding a project should stay cheap (markdown or GitHub API).
+- Content is source-controlled markdown/JSON; adding a project should stay cheap.
 - Not a blog, not a database-backed platform, no complex backend — static/Jamstack scope.
-- Explicitly undecided: whether the Projects section uses the live GitHub API (backlog 004) or hardcoded/Markdown entries (next 003).
+- Projects are curated, source-controlled entries selected for the portfolio.
 - Visitor-facing content ships **bilingual (Spanish + English)**; code, commits, and identifiers are English.
 
 ## Brand Commitments

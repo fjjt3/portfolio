@@ -2,12 +2,14 @@
 import Layout from '../layouts/Layout.astro';
 import Navbar from '../components/Navbar.astro';
 import Hero from '../components/Hero.astro';
+import Projects from '../components/Projects.astro';
 import CvSection from '../components/CvSection.astro';
 ---
 
 <Layout>
   <Navbar />
   <Hero />
+  <Projects />
   <CvSection />
 </Layout>
 
@@ -75,6 +77,86 @@ import CvSection from '../components/CvSection.astro';
     if (location) {
       location.textContent = translations.cv.location || locales.en.cv.location;
     }
+
+    const projectsHeading =
+      document.querySelector<HTMLElement>('[data-projects-heading]');
+    const projectsDescription =
+      document.querySelector<HTMLElement>('[data-projects-description]');
+    const projectCards =
+      document.querySelectorAll<HTMLElement>('[data-project-card]');
+    const fallbackProjects = locales.en.projects;
+    const projectContent = translations.projects || fallbackProjects;
+
+    if (projectsHeading) {
+      projectsHeading.textContent =
+        projectContent.title || fallbackProjects.title;
+    }
+    if (projectsDescription) {
+      projectsDescription.textContent =
+        projectContent.description || fallbackProjects.description;
+    }
+
+    if (projectCards.length !== fallbackProjects.items.length) {
+      throw new Error(`Projects translation is incomplete for locale "${locale}".`);
+    }
+
+    projectCards.forEach((card, index) => {
+      const fallbackProject = fallbackProjects.items[index];
+      const project =
+        projectContent.items[index] || fallbackProject;
+      const name = project.name || fallbackProject.name;
+      const description =
+        project.description || fallbackProject.description;
+      const technologies =
+        project.technologies?.length > 0
+          ? project.technologies
+          : fallbackProject.technologies;
+      const liveUrl = project.liveUrl || fallbackProject.liveUrl;
+      const sourceUrl = project.sourceUrl || fallbackProject.sourceUrl;
+      const technologiesLabel =
+        projectContent.technologiesLabel ||
+        fallbackProjects.technologiesLabel;
+      const liveLabel =
+        projectContent.liveLabel || fallbackProjects.liveLabel;
+      const sourceLabel =
+        projectContent.sourceLabel || fallbackProjects.sourceLabel;
+
+      const nameElement =
+        card.querySelector<HTMLElement>('[data-project-name]');
+      const descriptionElement =
+        card.querySelector<HTMLElement>('[data-project-description]');
+      const technologiesLabelElement =
+        card.querySelector<HTMLElement>('[data-project-technologies-label]');
+      const technologiesElement =
+        card.querySelector<HTMLElement>('[data-project-technologies]');
+      const liveLink =
+        card.querySelector<HTMLAnchorElement>('[data-project-live-link]');
+      const sourceLink =
+        card.querySelector<HTMLAnchorElement>('[data-project-source-link]');
+      const liveLinkLabel =
+        card.querySelector<HTMLElement>('[data-project-live-label]');
+      const sourceLinkLabel =
+        card.querySelector<HTMLElement>('[data-project-source-label]');
+
+      if (nameElement) nameElement.textContent = name;
+      if (descriptionElement) descriptionElement.textContent = description;
+      if (technologiesLabelElement) {
+        technologiesLabelElement.textContent = technologiesLabel;
+      }
+      if (technologiesElement) {
+        technologiesElement.textContent = technologies.join(', ');
+      }
+      if (liveLink) {
+        liveLink.href = liveUrl;
+        liveLink.setAttribute('aria-label', `${liveLabel}: ${name}`);
+      }
+      if (sourceLink) {
+        sourceLink.href = sourceUrl;
+        sourceLink.setAttribute('aria-label', `${sourceLabel}: ${name}`);
+      }
+      if (liveLinkLabel) liveLinkLabel.textContent = liveLabel;
+      if (sourceLinkLabel) sourceLinkLabel.textContent = sourceLabel;
+    });
 
     const headings = document.querySelectorAll<HTMLElement>('[data-cv-heading]');
     const bodies = document.querySelectorAll<HTMLElement>('[data-cv-body]');

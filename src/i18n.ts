@@ -5,6 +5,23 @@ interface CvSection {
   body: string;
 }
 
+export interface Project {
+  name: string;
+  description: string;
+  technologies: string[];
+  liveUrl: string;
+  sourceUrl: string;
+}
+
+interface ProjectsContent {
+  title: string;
+  description: string;
+  technologiesLabel: string;
+  liveLabel: string;
+  sourceLabel: string;
+  items: Project[];
+}
+
 interface LocaleMessages {
   documentTitle: string;
   description: string;
@@ -20,6 +37,7 @@ interface LocaleMessages {
     description: string;
     viewCv: string;
   };
+  projects: ProjectsContent;
 }
 
 export const localeNames: Record<Locale, string> = {
@@ -53,6 +71,48 @@ export const locales: Record<Locale, LocaleMessages> = {
       description:
         'Software engineer in Málaga working across Java, Spring Boot, and Quarkus. Microservices, cloud, and the observability around them.',
       viewCv: 'View CV',
+    },
+    projects: {
+      title: 'Projects',
+      description:
+        'Three selected projects spanning this portfolio, a hotel reservation system, and a Russian-language learning tool.',
+      technologiesLabel: 'Main technologies',
+      liveLabel: 'Live application',
+      sourceLabel: 'Source code',
+      items: [
+        {
+          name: 'Portfolio',
+          description:
+            'Personal portfolio built with Astro and Spec Driven Development. It presents the CV, translated content, and the retro-terminal visual identity.',
+          technologies: ['Astro', 'TypeScript', 'Tailwind CSS', 'Markdown'],
+          liveUrl: 'https://portfolio-uynb.onrender.com',
+          sourceUrl: 'https://github.com/fjjt3/portfolio/tree/main',
+        },
+        {
+          name: 'Finca La Carla',
+          description:
+            'Full-stack reservation system for a small hotel in Antequera, Málaga. It manages reservations through a Spring Boot REST API and an Angular interface.',
+          technologies: [
+            'Java 21',
+            'Spring Boot 3.2',
+            'JPA',
+            'H2',
+            'Angular 19',
+            'Bootstrap 5',
+          ],
+          liveUrl: 'https://finca-la-carla-frontend.onrender.com',
+          sourceUrl:
+            'https://github.com/fjjt3/FincaLaCarlaHotel/tree/main',
+        },
+        {
+          name: 'RusVoice',
+          description:
+            'Russian-language learning app that converts textbook excerpts into native-sounding Russian speech with stateless, in-memory MP3 streaming.',
+          technologies: ['Python', 'FastAPI', 'edge-tts', 'Docker'],
+          liveUrl: 'https://rusvoice.onrender.com',
+          sourceUrl: 'https://github.com/fjjt3/rusvoice/tree/master',
+        },
+      ],
     },
     cv: {
       role: 'Software Engineer',
@@ -165,6 +225,48 @@ _March 2021 – May 2021_`,
         'Ingeniero de software en Málaga, especializado en Java, Spring Boot y Quarkus. Microservicios, cloud y observabilidad.',
       viewCv: 'Ver currículum',
     },
+    projects: {
+      title: 'Proyectos',
+      description:
+        'Tres proyectos seleccionados: este portfolio, un sistema de reservas para un hotel y una herramienta para aprender ruso.',
+      technologiesLabel: 'Tecnologías principales',
+      liveLabel: 'Aplicación',
+      sourceLabel: 'Código fuente',
+      items: [
+        {
+          name: 'Portfolio',
+          description:
+            'Portfolio personal creado con Astro y desarrollo guiado por especificaciones. Presenta el currículum, contenido traducido y la identidad visual retro-terminal.',
+          technologies: ['Astro', 'TypeScript', 'Tailwind CSS', 'Markdown'],
+          liveUrl: 'https://portfolio-uynb.onrender.com',
+          sourceUrl: 'https://github.com/fjjt3/portfolio/tree/main',
+        },
+        {
+          name: 'Finca La Carla',
+          description:
+            'Sistema de reservas full-stack para un pequeño hotel en Antequera, Málaga. Gestiona reservas mediante una API REST con Spring Boot y una interfaz Angular.',
+          technologies: [
+            'Java 21',
+            'Spring Boot 3.2',
+            'JPA',
+            'H2',
+            'Angular 19',
+            'Bootstrap 5',
+          ],
+          liveUrl: 'https://finca-la-carla-frontend.onrender.com',
+          sourceUrl:
+            'https://github.com/fjjt3/FincaLaCarlaHotel/tree/main',
+        },
+        {
+          name: 'RusVoice',
+          description:
+            'Aplicación para aprender ruso que convierte fragmentos de libros de texto en voz rusa natural mediante streaming MP3 sin estado y en memoria.',
+          technologies: ['Python', 'FastAPI', 'edge-tts', 'Docker'],
+          liveUrl: 'https://rusvoice.onrender.com',
+          sourceUrl: 'https://github.com/fjjt3/rusvoice/tree/master',
+        },
+      ],
+    },
     cv: {
       role: 'Ingeniero de software',
       location: 'Málaga, España',
@@ -275,6 +377,48 @@ _Marzo de 2021 – Mayo de 2021_`,
       description:
         'Softwareentwickler in Málaga mit Schwerpunkt auf Java, Spring Boot und Quarkus. Microservices, Cloud und Observability.',
       viewCv: 'Lebenslauf ansehen',
+    },
+    projects: {
+      title: 'Projekte',
+      description:
+        'Drei ausgewählte Projekte: dieses Portfolio, ein Hotelreservierungssystem und ein Werkzeug zum Russischlernen.',
+      technologiesLabel: 'Haupttechnologien',
+      liveLabel: 'Live-Anwendung',
+      sourceLabel: 'Quellcode',
+      items: [
+        {
+          name: 'Portfolio',
+          description:
+            'Persönliches Portfolio mit Astro und spezifikationsgestützter Entwicklung. Es zeigt den Lebenslauf, übersetzte Inhalte und die retro-terminale Identität.',
+          technologies: ['Astro', 'TypeScript', 'Tailwind CSS', 'Markdown'],
+          liveUrl: 'https://portfolio-uynb.onrender.com',
+          sourceUrl: 'https://github.com/fjjt3/portfolio/tree/main',
+        },
+        {
+          name: 'Finca La Carla',
+          description:
+            'Full-Stack-Reservierungssystem für ein kleines Hotel in Antequera, Málaga. Reservierungen werden über eine Spring-Boot-REST-API und eine Angular-Oberfläche verwaltet.',
+          technologies: [
+            'Java 21',
+            'Spring Boot 3.2',
+            'JPA',
+            'H2',
+            'Angular 19',
+            'Bootstrap 5',
+          ],
+          liveUrl: 'https://finca-la-carla-frontend.onrender.com',
+          sourceUrl:
+            'https://github.com/fjjt3/FincaLaCarlaHotel/tree/main',
+        },
+        {
+          name: 'RusVoice',
+          description:
+            'Russischlern-App, die Textbuchauszüge in natürlich klingende russische Sprache umwandelt, mit zustandslosem MP3-Streaming im Arbeitsspeicher.',
+          technologies: ['Python', 'FastAPI', 'edge-tts', 'Docker'],
+          liveUrl: 'https://rusvoice.onrender.com',
+          sourceUrl: 'https://github.com/fjjt3/rusvoice/tree/master',
+        },
+      ],
     },
     cv: {
       role: 'Softwareentwickler',
@@ -387,6 +531,48 @@ _März 2021 – Mai 2021_`,
         'Ingénieur logiciel à Málaga, spécialisé en Java, Spring Boot et Quarkus. Microservices, cloud et observabilité.',
       viewCv: 'Voir le CV',
     },
+    projects: {
+      title: 'Projets',
+      description:
+        'Trois projets sélectionnés : ce portfolio, un système de réservation hôtelier et un outil d’apprentissage du russe.',
+      technologiesLabel: 'Principales technologies',
+      liveLabel: 'Application en ligne',
+      sourceLabel: 'Code source',
+      items: [
+        {
+          name: 'Portfolio',
+          description:
+            'Portfolio personnel créé avec Astro et le développement piloté par les spécifications. Il présente le CV, le contenu traduit et l’identité visuelle rétro-terminal.',
+          technologies: ['Astro', 'TypeScript', 'Tailwind CSS', 'Markdown'],
+          liveUrl: 'https://portfolio-uynb.onrender.com',
+          sourceUrl: 'https://github.com/fjjt3/portfolio/tree/main',
+        },
+        {
+          name: 'Finca La Carla',
+          description:
+            'Système full-stack de réservation pour un petit hôtel à Antequera, Málaga. Il gère les réservations via une API REST Spring Boot et une interface Angular.',
+          technologies: [
+            'Java 21',
+            'Spring Boot 3.2',
+            'JPA',
+            'H2',
+            'Angular 19',
+            'Bootstrap 5',
+          ],
+          liveUrl: 'https://finca-la-carla-frontend.onrender.com',
+          sourceUrl:
+            'https://github.com/fjjt3/FincaLaCarlaHotel/tree/main',
+        },
+        {
+          name: 'RusVoice',
+          description:
+            'Application d’apprentissage du russe qui transforme des extraits de manuel en voix russe naturelle grâce à un flux MP3 stateless en mémoire.',
+          technologies: ['Python', 'FastAPI', 'edge-tts', 'Docker'],
+          liveUrl: 'https://rusvoice.onrender.com',
+          sourceUrl: 'https://github.com/fjjt3/rusvoice/tree/master',
+        },
+      ],
+    },
     cv: {
       role: 'Ingénieur logiciel',
       location: 'Málaga, Espagne',
@@ -497,6 +683,48 @@ _Mars 2021 – mai 2021_`,
       description:
         'Инженер-программист в Малаге, специализирующийся на Java, Spring Boot и Quarkus. Микросервисы, облачные решения и наблюдаемость.',
       viewCv: 'Посмотреть резюме',
+    },
+    projects: {
+      title: 'Проекты',
+      description:
+        'Три выбранных проекта: это портфолио, система бронирования отеля и инструмент для изучения русского языка.',
+      technologiesLabel: 'Основные технологии',
+      liveLabel: 'Демо-приложение',
+      sourceLabel: 'Исходный код',
+      items: [
+        {
+          name: 'Portfolio',
+          description:
+            'Личное портфолио на Astro и разработке по спецификациям. Здесь представлены резюме, переведённый контент и визуальная идентичность ретро-терминала.',
+          technologies: ['Astro', 'TypeScript', 'Tailwind CSS', 'Markdown'],
+          liveUrl: 'https://portfolio-uynb.onrender.com',
+          sourceUrl: 'https://github.com/fjjt3/portfolio/tree/main',
+        },
+        {
+          name: 'Finca La Carla',
+          description:
+            'Full-stack система бронирования для небольшого отеля в Антекере, Малага. Бронирования управляются через REST API Spring Boot и интерфейс Angular.',
+          technologies: [
+            'Java 21',
+            'Spring Boot 3.2',
+            'JPA',
+            'H2',
+            'Angular 19',
+            'Bootstrap 5',
+          ],
+          liveUrl: 'https://finca-la-carla-frontend.onrender.com',
+          sourceUrl:
+            'https://github.com/fjjt3/FincaLaCarlaHotel/tree/main',
+        },
+        {
+          name: 'RusVoice',
+          description:
+            'Приложение для изучения русского языка, преобразующее отрывки учебников в естественную русскую речь с stateless MP3-потоком в памяти.',
+          technologies: ['Python', 'FastAPI', 'edge-tts', 'Docker'],
+          liveUrl: 'https://rusvoice.onrender.com',
+          sourceUrl: 'https://github.com/fjjt3/rusvoice/tree/master',
+        },
+      ],
     },
     cv: {
       role: 'Инженер-программист',
