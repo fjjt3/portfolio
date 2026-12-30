@@ -26,6 +26,7 @@ CV, translated content, a retro-terminal visual identity, and links to featured
 work.
 
 - Live: https://portfolio-uynb.onrender.com
+- Live (Vercel): https://portfolio-smoky-alpha-g6p04lx3wn.vercel.app/
 - Source: https://github.com/fjjt3/portfolio/tree/main
 - Main technologies: Astro, TypeScript, Tailwind CSS, Markdown
 

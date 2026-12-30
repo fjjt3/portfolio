@@ -10,6 +10,7 @@ export interface Project {
   description: string;
   technologies: string[];
   liveUrl: string;
+  vercelUrl?: string;
   sourceUrl: string;
 }
 
@@ -18,6 +19,7 @@ interface ProjectsContent {
   description: string;
   technologiesLabel: string;
   liveLabel: string;
+  liveVercelLabel: string;
   sourceLabel: string;
   items: Project[];
 }
@@ -78,6 +80,7 @@ export const locales: Record<Locale, LocaleMessages> = {
         'Three selected projects spanning this portfolio, a hotel reservation system, and a Russian-language learning tool.',
       technologiesLabel: 'Main technologies',
       liveLabel: 'Live application',
+      liveVercelLabel: 'Live application · Vercel',
       sourceLabel: 'Source code',
       items: [
         {
@@ -86,6 +89,8 @@ export const locales: Record<Locale, LocaleMessages> = {
             'Personal portfolio built with Astro and Spec Driven Development. It presents the CV, translated content, and the retro-terminal visual identity.',
           technologies: ['Astro', 'TypeScript', 'Tailwind CSS', 'Markdown'],
           liveUrl: 'https://portfolio-uynb.onrender.com',
+          vercelUrl:
+            'https://portfolio-smoky-alpha-g6p04lx3wn.vercel.app/',
           sourceUrl: 'https://github.com/fjjt3/portfolio/tree/main',
         },
         {
@@ -231,6 +236,7 @@ _March 2021 – May 2021_`,
         'Tres proyectos seleccionados: este portfolio, un sistema de reservas para un hotel y una herramienta para aprender ruso.',
       technologiesLabel: 'Tecnologías principales',
       liveLabel: 'Aplicación',
+      liveVercelLabel: 'Aplicación · Vercel',
       sourceLabel: 'Código fuente',
       items: [
         {
@@ -239,6 +245,8 @@ _March 2021 – May 2021_`,
             'Portfolio personal creado con Astro y desarrollo guiado por especificaciones. Presenta el currículum, contenido traducido y la identidad visual retro-terminal.',
           technologies: ['Astro', 'TypeScript', 'Tailwind CSS', 'Markdown'],
           liveUrl: 'https://portfolio-uynb.onrender.com',
+          vercelUrl:
+            'https://portfolio-smoky-alpha-g6p04lx3wn.vercel.app/',
           sourceUrl: 'https://github.com/fjjt3/portfolio/tree/main',
         },
         {
@@ -384,6 +392,7 @@ _Marzo de 2021 – Mayo de 2021_`,
         'Drei ausgewählte Projekte: dieses Portfolio, ein Hotelreservierungssystem und ein Werkzeug zum Russischlernen.',
       technologiesLabel: 'Haupttechnologien',
       liveLabel: 'Live-Anwendung',
+      liveVercelLabel: 'Live-Anwendung · Vercel',
       sourceLabel: 'Quellcode',
       items: [
         {
@@ -392,6 +401,8 @@ _Marzo de 2021 – Mayo de 2021_`,
             'Persönliches Portfolio mit Astro und spezifikationsgestützter Entwicklung. Es zeigt den Lebenslauf, übersetzte Inhalte und die retro-terminale Identität.',
           technologies: ['Astro', 'TypeScript', 'Tailwind CSS', 'Markdown'],
           liveUrl: 'https://portfolio-uynb.onrender.com',
+          vercelUrl:
+            'https://portfolio-smoky-alpha-g6p04lx3wn.vercel.app/',
           sourceUrl: 'https://github.com/fjjt3/portfolio/tree/main',
         },
         {
@@ -537,6 +548,7 @@ _März 2021 – Mai 2021_`,
         'Trois projets sélectionnés : ce portfolio, un système de réservation hôtelier et un outil d’apprentissage du russe.',
       technologiesLabel: 'Principales technologies',
       liveLabel: 'Application en ligne',
+      liveVercelLabel: 'Application en ligne · Vercel',
       sourceLabel: 'Code source',
       items: [
         {
@@ -545,6 +557,8 @@ _März 2021 – Mai 2021_`,
             'Portfolio personnel créé avec Astro et le développement piloté par les spécifications. Il présente le CV, le contenu traduit et l’identité visuelle rétro-terminal.',
           technologies: ['Astro', 'TypeScript', 'Tailwind CSS', 'Markdown'],
           liveUrl: 'https://portfolio-uynb.onrender.com',
+          vercelUrl:
+            'https://portfolio-smoky-alpha-g6p04lx3wn.vercel.app/',
           sourceUrl: 'https://github.com/fjjt3/portfolio/tree/main',
         },
         {
@@ -690,6 +704,7 @@ _Mars 2021 – mai 2021_`,
         'Три выбранных проекта: это портфолио, система бронирования отеля и инструмент для изучения русского языка.',
       technologiesLabel: 'Основные технологии',
       liveLabel: 'Демо-приложение',
+      liveVercelLabel: 'Демо-приложение · Vercel',
       sourceLabel: 'Исходный код',
       items: [
         {
@@ -698,6 +713,8 @@ _Mars 2021 – mai 2021_`,
             'Личное портфолио на Astro и разработке по спецификациям. Здесь представлены резюме, переведённый контент и визуальная идентичность ретро-терминала.',
           technologies: ['Astro', 'TypeScript', 'Tailwind CSS', 'Markdown'],
           liveUrl: 'https://portfolio-uynb.onrender.com',
+          vercelUrl:
+            'https://portfolio-smoky-alpha-g6p04lx3wn.vercel.app/',
           sourceUrl: 'https://github.com/fjjt3/portfolio/tree/main',
         },
         {

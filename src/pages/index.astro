@@ -118,6 +118,8 @@ import CvSection from '../components/CvSection.astro';
         fallbackProjects.technologiesLabel;
       const liveLabel =
         projectContent.liveLabel || fallbackProjects.liveLabel;
+      const liveVercelLabel =
+        projectContent.liveVercelLabel || fallbackProjects.liveVercelLabel;
       const sourceLabel =
         projectContent.sourceLabel || fallbackProjects.sourceLabel;
 
@@ -131,10 +133,14 @@ import CvSection from '../components/CvSection.astro';
         card.querySelector<HTMLElement>('[data-project-technologies]');
       const liveLink =
         card.querySelector<HTMLAnchorElement>('[data-project-live-link]');
+      const vercelLink =
+        card.querySelector<HTMLAnchorElement>('[data-project-vercel-link]');
       const sourceLink =
         card.querySelector<HTMLAnchorElement>('[data-project-source-link]');
       const liveLinkLabel =
         card.querySelector<HTMLElement>('[data-project-live-label]');
+      const vercelLinkLabel =
+        card.querySelector<HTMLElement>('[data-project-vercel-label]');
       const sourceLinkLabel =
         card.querySelector<HTMLElement>('[data-project-source-label]');
 
@@ -150,11 +156,24 @@ import CvSection from '../components/CvSection.astro';
         liveLink.href = liveUrl;
         liveLink.setAttribute('aria-label', `${liveLabel}: ${name}`);
       }
+      if (vercelLink) {
+        const vercelUrl = project.vercelUrl;
+        if (vercelUrl) {
+          vercelLink.href = vercelUrl;
+          vercelLink.setAttribute(
+            'aria-label',
+            `${liveVercelLabel}: ${name}`,
+          );
+        }
+      }
       if (sourceLink) {
         sourceLink.href = sourceUrl;
         sourceLink.setAttribute('aria-label', `${sourceLabel}: ${name}`);
       }
       if (liveLinkLabel) liveLinkLabel.textContent = liveLabel;
+      if (vercelLinkLabel) {
+        vercelLinkLabel.textContent = liveVercelLabel;
+      }
       if (sourceLinkLabel) sourceLinkLabel.textContent = sourceLabel;
     });
 
